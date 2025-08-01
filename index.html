@@ -1,0 +1,28 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quizathon by Kajal Bindal</title>
+  <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+  <div class="home" id="home">
+    <h1>Quizathon conducted by Kajal Bindal</h1>
+    <button onclick="startQuiz()">Start Quiz</button>
+  </div>
+  <div class="quiz-container" id="quiz">
+    <div class="timer" id="timer">Time Left: 30s</div>
+    <h2 id="question"></h2>
+    <div id="options"></div>
+    <div class="fact" id="fact"></div>
+    <button class="next-btn" id="nextBtn" onclick="loadNextQuestion()">Next
+ Question</button>
+  </div>
+  <div class="result-screen" id="resultScreen">
+    <h2> Quiz Complete!</h2>
+    <p id="scoreText"></p>
+  </div>
+  <script src="script.js"></script>
+ </body>
+ </html>
